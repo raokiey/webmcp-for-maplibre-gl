@@ -3,7 +3,6 @@
 [MapLibre GL JS](https://maplibre.org/maplibre-gl-js/docs/)で作成したWeb地図に、AIエージェントが使えるツールを追加するプラグインと、そのデモです。  
 [WebMCP](https://developer.chrome.com/docs/ai/webmcp)という仕組みを使い、座標を指定した移動、ピンの検索、ポップアップの表示といった操作を、AIエージェントから直接行えるようにしています。  
 
-<br/>
 
 ## デモ
 ### 全国8か所の地図
@@ -14,7 +13,6 @@
 ツールを1つだけ自分で登録した、最小のサンプルです。  
 [デモページ](https://raokiey.github.io/webmcp-for-maplibre-gl/examples/move-map/)  
 
-<br/>
 
 ## 機能
 - 地図の移動と、表示している範囲の確認  
@@ -24,7 +22,6 @@
 
 ツールの一覧やオプションは、[`webmcp/README.md`](webmcp/README.md)をご覧ください。  
 
-<br/>
 
 ## 注意事項
 - __あくまで個人が趣味で開発したものです__  
@@ -32,7 +29,6 @@
 - WebMCPは試験段階のため、仕様が変わると動かなくなる可能性があります  
 - このツールを利用したことによって生じたいかなる損害についても、ツール作成者は責任を負いかねます  
 
-<br/>
 
 ## 使い方
 ### デモを試す
@@ -68,7 +64,6 @@ VS CodeのLive Serverなどを使い、`localhost`のページとして開いて
 プラグイン本体は[`webmcp/maplibre-webmcp.mjs`](webmcp/maplibre-webmcp.mjs)の1ファイルです。ほかのパッケージは不要です。  
 組み込む手順は、[自分の地図に組み込む](webmcp/README.md#自分の地図に組み込む)にまとめています。  
 
-<br/>
 
 ## 技術スタック
 
@@ -79,7 +74,6 @@ VS CodeのLive Serverなどを使い、`localhost`のページとして開いて
 |言語|JavaScript（ES Modules）、ビルド不要|
 |背景地図|OpenStreetMap Japanのタイル|
 
-<br/>
 
 ## ディレクトリ構成
 
@@ -98,24 +92,20 @@ VS CodeのLive Serverなどを使い、`localhost`のページとして開いて
     └── move-map/               # 地図を移動するツールを1つだけ登録したサンプル
 ```
 
-<br/>
 
 ## ライセンスについて
 - ソースコード: [MIT](LICENSE)  
 
-<br/>
 
 ## 使用しているデータの出典
 - 背景地図: [OpenStreetMap Japan](https://tile.openstreetmap.jp/)のタイルを使用
 - 地図に表示しているデータ: 一部の地点の座標は、[OpenStreetMap](https://www.openstreetmap.org/copyright)の検索結果をもとに調整しました。
 
-<br/>
 
 ## 生成AIの活用について
 このリポジトリのコードとドキュメントは、生成AI（Claude、ChatGPT）を活用して作成しました。  
 動作はGoogle ChromeとChatGPTデスクトップアプリを用いて作成者が確認しました。
 
-<br/>
 
 ## 更新履歴
 |更新日|更新内容|
