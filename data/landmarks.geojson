@@ -1,0 +1,77 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": 5831,
+      "properties": { "name": "大通公園" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [141.351257, 43.060387]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 2764,
+      "properties": { "name": "定禅寺通" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [140.8674, 38.2655]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 9406,
+      "properties": { "name": "丸の内仲通り" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [139.7628, 35.68]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 3178,
+      "properties": { "name": "名古屋駅前" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [136.882492, 35.170776]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 7052,
+      "properties": { "name": "御堂筋" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [135.5003, 34.6715]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 1693,
+      "properties": { "name": "道後公園" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [132.786789, 33.848431]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 8247,
+      "properties": { "name": "博多駅前" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [130.420593, 33.589783]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": 4519,
+      "properties": { "name": "国際通り" },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [127.6883, 26.2163]
+      }
+    }
+  ]
+}

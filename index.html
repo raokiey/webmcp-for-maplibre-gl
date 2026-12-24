@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MapLibre GL JS × WebMCP デモ</title>
+    <meta name="description" content="MapLibre GL JSの地図に、AIエージェントが使えるWebMCPのツールを追加したデモです。" />
+    <link href="style.css" rel="stylesheet" />
+    <!-- MapLibre GL JS stylesheet -->
+    <link href="https://unpkg.com/maplibre-gl@6.23.0/dist/maplibre-gl.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="map"></div>
+    <p id="map-error" role="alert" hidden></p>
+    <!-- Map initialization as a module, for the ES module format of v6 -->
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

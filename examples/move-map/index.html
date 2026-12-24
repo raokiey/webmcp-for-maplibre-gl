@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>はじめてのWebMCP地図</title>
+    <link href="https://unpkg.com/maplibre-gl@6.23.0/dist/maplibre-gl.css" rel="stylesheet" />
+    <style>
+      body { margin: 0; }
+      #map { height: 100vh; }
+    </style>
+  </head>
+  <body>
+    <div id="map"></div>
+    <script type="module">
+      import * as maplibregl from 'https://unpkg.com/maplibre-gl@6.23.0/dist/maplibre-gl.mjs';
+
+      // ふつうの地図
+      const map = new maplibregl.Map({
+        container: 'map',
+        style: 'https://tile.openstreetmap.jp/styles/osm-bright-ja/style.json',
+        center: [139.7454, 35.6586],
+        zoom: 14,
+      });
+
+      // ここからWebMCP。対応していないブラウザでは何もしない
+      if (document.modelContext) {
+        await document.modelContext.registerTool({
+          name: 'move_map',
+          description: '指定した緯度・経度が中心になるように地図を移動する',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              latitude: { type: 'number', description: '緯度' },
+              longitude: { type: 'number', description: '経度' },
+              zoom: { type: 'number', description: 'ズームレベル。16で通りが分かる大きさ' },
+            },
+            required: ['latitude', 'longitude', 'zoom'],
+          },
+          execute: async ({ latitude, longitude, zoom }) => {
+            map.jumpTo({ center: [longitude, latitude], zoom });
+            return `緯度${latitude}、経度${longitude}、ズーム${zoom}に移動しました`;
+          },
+        });
+      }
+    </script>
+  </body>
+</html>
